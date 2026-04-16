@@ -1,0 +1,11 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "Premium Expense Tracker Web App",
+  "scripts": {
+    "dev": "http-server -p 8080",
+    "build": "echo 'No build needed for static site'"
+  },
+  "author": "",
+  "license": "MIT"
+}
